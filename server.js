@@ -55,9 +55,9 @@ app.use('/uploads', express.static(uploadDir));
 const mysql = require('mysql'); // sql 변수 생성
 const connection = mysql.createPool({
   connectionLimit: 10,
-  host: process.env.DB_HOST || 'localhost',
+  host: process.env.DB_HOST || 'hanatour',
   user: 'root',
-  password: process.env.DB_PASSWORD || '',
+  password: process.env.DB_PASSWORD || '1234',
   database: 'hanatour',
   dateStrings: true
 });
